@@ -1,0 +1,288 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-05-04 01:15">
+  <shop>
+    <name>cartune-euro.ru</name>
+    <company>cartune-euro.ru</company>
+    <url>https://cartune-euro.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1900297074">АКПП ZF6HP28 для BMW</category>
+    </categories>
+    <offers>
+      <offer id="152846918697714222705487956114953749659" available="true" type="vendor.model">
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da300/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1900297074</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_370.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_371.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_372.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_373.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_374.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>ZF6HP28 5 2007 E60 N62B40A</model>
+        <description>Контрактная АКПП ZF6HP28 для BMW 5 серии (E60) 2007 года с двигателем N62B40A. Оригинальный пробег 64 813 км, подтвержденный аукционным листом из Японии. Номер производителя</description>
+        <sales_notes>Оригинальный пробег 64813 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП ZF6HP28</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N62B40A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007592403</param>
+        <param name="Кросс-номера">24007572506</param>
+      </offer>
+      <offer id="187599027241687573803270027187641031319" available="true" type="vendor.model">
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da300/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1900297074</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_370.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_371.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_372.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_373.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_374.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>ZF6HP28 5 2007 E60 N62B40A</model>
+        <description>Оригинальная контрактная АКПП ZF6HP28 для BMW 5 (E60) 2007 года. Двигатель N62B40A. Пробег 64 813 км, аукционный лист прилагается. Номер 24007592403. Гарантия качества.</description>
+        <sales_notes>Оригинальный пробег 64813 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП ZF6HP28</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N62B40A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007592403</param>
+        <param name="Кросс-номера">24007572506</param>
+      </offer>
+      <offer id="136631726799568283298596839628213383961" available="true" type="vendor.model">
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da300/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1900297074</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_370.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_371.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_372.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_373.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_374.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>ZF6HP28 5 2007 E60 N62B40A</model>
+        <description>Контрактная АКПП ZF6HP28 для BMW 5 серии E60 2007 года. Мотор N62B40A. Пробег 64 813 км. Есть аукционный лист. Номер 24007592403. В наличии в Москве. Возможна отправка</description>
+        <sales_notes>Оригинальный пробег 64813 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП ZF6HP28</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N62B40A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007592403</param>
+        <param name="Кросс-номера">24007572506</param>
+      </offer>
+      <offer id="195334141196130001128786497665220550999" available="true" type="vendor.model">
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da300/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1900297074</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_370.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_371.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_372.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_373.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_374.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>ZF6HP28 5 2007 E60 N62B40A</model>
+        <description>АКПП ZF6HP28 контрактная для BMW 5 (E60) 2007 года с двигателем N62B40A. Оригинальный пробег 64 813 км, аукционный лист из Японии. Номер 24007592403. Кросс 24007572506.</description>
+        <sales_notes>Оригинальный пробег 64813 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП ZF6HP28</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N62B40A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007592403</param>
+        <param name="Кросс-номера">24007572506</param>
+      </offer>
+      <offer id="99529667288201794314038181789013141762" available="true" type="vendor.model">
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd26f/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1900297074</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_563.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_564.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_565.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_566.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_567.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>ZF6HP28 5 2007 E60 N62B40A</model>
+        <description>Контрактная АКПП ZF6HP28 для BMW 5 (E60) 2007 года с двигателем N62B40A. Пробег 82 934 км, аукционный лист из Японии. Гарантия качества.</description>
+        <sales_notes>Пробег 82 934 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП ZF6HP28</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N62B40A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007592403</param>
+        <param name="Пробег">82 934 км</param>
+      </offer>
+      <offer id="269336110896594622035441024692858911546" available="true" type="vendor.model">
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd26f/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1900297074</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_563.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_564.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_565.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_566.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_567.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>ZF6HP28 5 2007 E60 N62B40A</model>
+        <description>Оригинальная контрактная АКПП ZF6HP28 для BMW 5 Series (E60) 2007, двигатель N62B40A. Пробег 82 934 км, подтвержденный аукционным листом.</description>
+        <sales_notes>Пробег 82 934 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП ZF6HP28</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N62B40A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007592403</param>
+        <param name="Пробег">82 934 км</param>
+      </offer>
+      <offer id="260381843757985449874059611439099110303" available="true" type="vendor.model">
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd26f/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1900297074</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_563.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_564.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_565.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_566.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_567.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>ZF6HP28 5 2007 E60 N62B40A</model>
+        <description>Контрактная АКПП ZF6HP28 для BMW 5 (E60) 2007, N62B40A. Пробег 82 934 км, аукционный лист. В наличии в Москве.</description>
+        <sales_notes>Пробег 82 934 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП ZF6HP28</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N62B40A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007592403</param>
+        <param name="Пробег">82 934 км</param>
+      </offer>
+      <offer id="11294423876323483418102862258384650957" available="true" type="vendor.model">
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd26f/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1900297074</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_563.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_564.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_565.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_566.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_567.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>ZF6HP28 5 2007 E60 N62B40A</model>
+        <description>АКПП ZF6HP28 контрактная для BMW 5 (E60) 2007, двигатель N62B40A. Пробег 82 934 км, аукционный лист. Гарантия.</description>
+        <sales_notes>Пробег 82 934 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП ZF6HP28</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N62B40A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007592403</param>
+        <param name="Пробег">82 934 км</param>
+      </offer>
+    </offers>
+    <collections>
+      <collection id="1900297074">
+        <url>https://cartune-euro.ru/bmw/vse-modeli/akpp-zf6hp28/</url>
+        <name>АКПП ZF6HP28 для BMW</name>
+        <description>Автоматическая коробка передач ZF6HP28 для всех моделей BMW</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_370.jpg</picture>
+      </collection>
+      <collection id="col_152846918697714222705487956114953749659">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da300/</url>
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A c доставкой</name>
+        <description>Контрактная АКПП ZF6HP28 для BMW 5 серии (E60) 2007 года с двигателем N62B40A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_370.jpg</picture>
+      </collection>
+      <collection id="col_187599027241687573803270027187641031319">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da300/</url>
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A с гарантией</name>
+        <description>Оригинальная контрактная АКПП ZF6HP28 для BMW 5 (E60) 2007 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_370.jpg</picture>
+      </collection>
+      <collection id="col_136631726799568283298596839628213383961">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da300/</url>
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A заказать</name>
+        <description>Контрактная АКПП ZF6HP28 для BMW 5 серии E60 2007 года. Мотор N62B40A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_370.jpg</picture>
+      </collection>
+      <collection id="col_195334141196130001128786497665220550999">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da300/</url>
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A купить</name>
+        <description>АКПП ZF6HP28 контрактная для BMW 5 (E60) 2007 года с двигателем N62B40A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_370.jpg</picture>
+      </collection>
+      <collection id="col_99529667288201794314038181789013141762">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd26f/</url>
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A c доставкой</name>
+        <description>Контрактная АКПП ZF6HP28 для BMW 5 (E60) 2007 года с двигателем N62B40A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_563.jpg</picture>
+      </collection>
+      <collection id="col_269336110896594622035441024692858911546">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd26f/</url>
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A с гарантией</name>
+        <description>Оригинальная контрактная АКПП ZF6HP28 для BMW 5 Series (E60) 2007, двигатель</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_563.jpg</picture>
+      </collection>
+      <collection id="col_260381843757985449874059611439099110303">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd26f/</url>
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A заказать</name>
+        <description>Контрактная АКПП ZF6HP28 для BMW 5 (E60) 2007, N62B40A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_563.jpg</picture>
+      </collection>
+      <collection id="col_11294423876323483418102862258384650957">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd26f/</url>
+        <name>АКПП ZF6HP28 BMW 5 2007 E60 N62B40A купить</name>
+        <description>АКПП ZF6HP28 контрактная для BMW 5 (E60) 2007, двигатель N62B40A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/13/0010_13_563.jpg</picture>
+      </collection>
+    </collections>
+  </shop>
+</yml_catalog>
